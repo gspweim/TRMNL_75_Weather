@@ -1,0 +1,37 @@
+# --- Arduino Build Artifacts ---
+# Exclude the temporary build directory created by Arduino IDE/CLI
+build/
+bin/
+obj/
+
+# Exclude compiled binaries
+*.hex
+*.elf
+*.bin
+*.zip
+*.o
+
+# --- IDE Specific Files ---
+# Arduino IDE 2.x / VS Code settings
+.vscode/
+.arduino/
+arduino.json
+
+# Visual Micro (Visual Studio extension)
+__vm/
+*.vcxproj
+*.sln
+
+# --- Library & Dependency Management ---
+# If you use local libraries or staging areas
+libraries/
+# But DO NOT ignore your own custom libraries if they are part of the repo
+
+# --- OS Specific Files ---
+.DS_Store
+Thumbs.db
+
+# --- Hardware/Secret Configs ---
+# If you have a file containing WiFi passwords or API keys
+secrets.h
+config_local.h
